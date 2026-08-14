@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game One | تواصل معنا</title>
+  <meta name="description" content="نموذج التواصل مع فريق Game One" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">GAME ONE</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="القائمة">&#9776;</button>
+      <nav>
+        <ul id="navList">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="games.html">الألعاب والمحركات</a></li>
+          <li><a href="videos.html">فيديوهات التعلم</a></li>
+          <li><a href="contact.html" class="active">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">تواصل معنا</h2>
+      <p class="section-sub">لديك سؤال أو اقتراح؟ يسعدنا أن نسمع منك.</p>
+
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <h3>نسعد بمساعدتك</h3>
+          <p>
+            سواء كنت مبتدئاً تبحث عن توجيه أو مطوراً يريد مشاركة مشروعه،
+            فريق Game One جاهز للرد على جميع استفساراتك خلال 24 ساعة.
+          </p>
+
+          <div class="info-row">
+            <div class="info-icon">&#128231;</div>
+            <div>
+              <strong>البريد الإلكتروني</strong><br />
+              <span style="color: var(--muted);">contact@gameone.com</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">&#128222;</div>
+            <div>
+              <strong>الهاتف</strong><br />
+              <span style="color: var(--muted);">+966 50 000 0000</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">&#128205;</div>
+            <div>
+              <strong>العنوان</strong><br />
+              <span style="color: var(--muted);">الرياض، المملكة العربية السعودية</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">&#128337;</div>
+            <div>
+              <strong>ساعات العمل</strong><br />
+              <span style="color: var(--muted);">الأحد - الخميس، 9 صباحاً - 6 مساءً</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">الاسم الكامل *</label>
+              <input type="text" id="name" name="name" placeholder="اكتب اسمك" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني *</label>
+              <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">الموضوع</label>
+              <select id="subject" name="subject">
+                <option value="استفسار عام">استفسار عام</option>
+                <option value="استفسار عن المحركات">استفسار عن المحركات</option>
+                <option value="اقتراح لعبة">اقتراح لعبة</option>
+                <option value="طلب درس جديد">طلب درس جديد</option>
+                <option value="مشكلة تقنية">مشكلة تقنية</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">رسالتك *</label>
+              <textarea id="message" name="message" placeholder="اكتب رسالتك هنا..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الرسالة</button>
+
+            <div class="form-success" id="formSuccess">تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Game One - جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
